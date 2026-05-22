@@ -2,7 +2,7 @@
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=300&color=F5A9B8&center=true&multiline=true&repeat=false&width=500&height=55&lines=Hiiii+i'm+MarceM3llow+%3E%3A3;A+Cow+Girl+that+got+her+hands+on+a+laptop" alt="Typing SVG" /></a>
 
-<img width="200" height="130" alt="pochita-chainsaw-man" src="https://github.com/user-attachments/assets/ef1b8fee-bfb0-4c4a-a6f3-0f28fdb51ec9" align="left" />
+<img width="150" height="130" alt="pochita-chainsaw-man" src="https://github.com/user-attachments/assets/ef1b8fee-bfb0-4c4a-a6f3-0f28fdb51ec9" align="left" />
 
 <img width="150" height="130" alt="200w" src="https://github.com/user-attachments/assets/4066cbab-e461-4e6f-ba35-2bffe10c18f4" align="right" />
 
